@@ -1,0 +1,12 @@
+﻿
+USE LoginDB;
+GO
+
+CREATE TABLE Users (
+    ID INT PRIMARY KEY IDENTITY(1,1),
+    FirstName NVARCHAR(50),
+    LastName NVARCHAR(50),
+    Username NVARCHAR(50) UNIQUE,
+    Password NVARCHAR(50)
+);
+GO
